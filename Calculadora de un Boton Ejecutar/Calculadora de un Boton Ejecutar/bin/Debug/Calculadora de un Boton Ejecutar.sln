@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "Calculadora de un Boton Ejecutar", "Calculadora de un Boton Ejecutar.exe", "{9213A556-330B-43AE-BEF6-30A299D61D36}"
+	ProjectSection(DebuggerProjectSystem) = preProject
+		PortSupplier = 00000000-0000-0000-0000-000000000000
+		Executable = O:\POO\Calculadora de un Boton Ejecutar\Calculadora de un Boton Ejecutar\bin\Debug\Calculadora de un Boton Ejecutar.exe
+		RemoteMachine = SERSMITH
+		StartingDirectory = O:\POO\Calculadora de un Boton Ejecutar\Calculadora de un Boton Ejecutar\bin\Debug
+		Environment = Predeterminado
+		LaunchingEngine = 00000000-0000-0000-0000-000000000000
+		LaunchSQLEngine = No
+		AttachLaunchAction = No
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9213A556-330B-43AE-BEF6-30A299D61D36}.Debug|x86.ActiveCfg = Debug|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
